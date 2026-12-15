@@ -1,0 +1,54 @@
+type: line
+title: Velocity vs Time
+xlabel: Time ($t$ / $\text{s}$)
+ylabel: Velocity ($v$ / $\text{m/s}$)
+axes:
+  xmin: 0.0
+  xmax: 5.0
+  xtick_distance: 1.0
+  ymin: 0.0
+  ymax: 10.0
+  ytick_distance: 2.0
+  x_major_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: solid
+  y_major_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: solid
+  x_minor_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: dotted
+    divisions: 5
+  y_minor_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: dashed
+    divisions: 5
+data: null
+datasets:
+- name: Velocity Line
+  label: Motion
+  type: line
+  color: '#1f77b4'
+  point_size: 4
+  coordinates:
+  - x: 0.0
+    y: 0.0
+  - x: 1.0
+    y: 2.0
+  - x: 2.0
+    y: 4.0
+  - x: 3.0
+    y: 6.0
+  - x: 4.0
+    y: 8.0
+  - x: 5.0
+    y: 10.0
+  points: null
