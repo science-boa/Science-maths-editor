@@ -1,0 +1,36 @@
+id: PCC3
+metadata:
+  topic: Percentage Change
+  marks: 2
+  difficulty_level: 2.0
+question:
+  text: 'A student measures the mass of a copper block before and after a heating
+    experiment. The initial mass is $245\text{ g}$ and the final mass is $260\text{
+    g}$. Calculate the percentage increase in mass. Use the equation: $\text{Percentage
+    change} = \frac{\text{Change in value}}{\text{Original value}} \times 100$'
+  variables: []
+solution:
+  final_answer: 6.12
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Calculate the change in mass by subtracting the initial mass from the final
+      mass: $260 - 245 = 15\text{ g}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 15.0
+    tolerance: 0.1
+  - step_number: 2
+    text: 'Divide the change by the original mass and multiply by $100$: $\frac{15}{245}
+      \times 100 = 6.12\%$.'
+    marks_assigned: 1
+    check_type: range
+    milestone_value: 6.12
+    tolerance: 0.1
+media:
+  diagram_url: I/PCC3.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Calculations
+- Percentage Change
