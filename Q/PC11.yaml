@@ -1,0 +1,36 @@
+id: PC11
+metadata:
+  topic: Biology
+  marks: 2
+  difficulty_level: 1.5
+question:
+  text: A student counts the number of cells in a microscopic field of view. Out of
+    a total of $250$ cells counted, $45$ cells are observed to be in mitosis. Calculate
+    the percentage of cells that are in mitosis.
+  variables:
+  - total_cells
+  - mitotic_cells
+solution:
+  final_answer: 18.0
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Divide the number of cells in mitosis by the total number of cells: $\frac{45}{250}$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.18
+    tolerance: 0.01
+  - step_number: 2
+    text: 'Multiply by $100$ to find the percentage: $0.18 \times 100 = 18\%$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 18.0
+    tolerance: 0.1
+media:
+  diagram_url: I/PC11.png
+  video_explainer_url: null
+tags:
+- GCSE
+- Biology
+- Percentage
+- Cell Cycle
