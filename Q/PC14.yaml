@@ -1,0 +1,35 @@
+id: PC14
+metadata:
+  topic: Atmosphere Chemistry
+  marks: 2
+  difficulty_level: 1.5
+question:
+  text: A sample of dry air with a total volume of $500\text{ cm}^3$ contains $39\text{
+    cm}^3$ of argon. Calculate the percentage of argon in this air sample.
+  variables:
+  - total_volume
+  - argon_volume
+solution:
+  final_answer: 7.8
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Substitute the values into the percentage formula: $\frac{\text{volume
+      of argon}}{\text{total volume}} \times 100$'
+    marks_assigned: 1
+    check_type: expression
+    milestone_value: 7.8
+    tolerance: 0.1
+  - step_number: 2
+    text: Calculate the final percentage value to get $7.8\%$.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 7.8
+    tolerance: 0.0
+media:
+  diagram_url: I/PC14.png
+  video_explainer_url: null
+tags:
+- GCSE Chemistry
+- Atmosphere
+- Percentage Calculation
