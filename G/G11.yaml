@@ -1,0 +1,45 @@
+type: bar
+title: Blood Group Distribution
+xlabel: Blood Group
+ylabel: Number of Individuals
+axes:
+  xmin: null
+  xmax: null
+  xtick_distance: null
+  ymin: 0.0
+  ymax: 25.0
+  ytick_distance: 5.0
+  x_major_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: solid
+  y_major_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: solid
+  x_minor_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: dotted
+    divisions: 5
+  y_minor_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: dashed
+    divisions: 5
+data:
+  labels:
+  - A
+  - B
+  - AB
+  - O
+  values:
+  - 15.0
+  - 12.0
+  - 4.0
+  - 20.0
+datasets: null
