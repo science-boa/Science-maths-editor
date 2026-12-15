@@ -1,0 +1,36 @@
+id: PC15
+metadata:
+  topic: Environmental Chemistry
+  marks: 2
+  difficulty_level: 0.5
+question:
+  text: A sample of polluted river water with a total mass of $438\text{ g}$ was found
+    to contain $1.74\text{ g}$ of dissolved nitrates. Calculate the percentage by
+    mass of dissolved nitrates in the water sample. Give your answer to three significant
+    figures.
+  variables: []
+solution:
+  final_answer: 0.397
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: Divide the mass of the dissolved nitrates by the total mass of the water
+      sample.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.0039726
+    tolerance: 0.0001
+  - step_number: 2
+    text: Multiply by $100$ to convert to a percentage and round to three significant
+      figures.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.397
+    tolerance: 0.005
+media:
+  diagram_url: I/PC15.png
+  video_explainer_url: null
+tags:
+- GCSE Chemistry
+- Percentage Calculation
+- Environmental Chemistry
