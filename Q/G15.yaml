@@ -1,0 +1,43 @@
+id: G15
+metadata:
+  topic: History of the Atmosphere
+  marks: 3
+  difficulty_level: 0.6
+question:
+  text: Using the provided graph showing the composition of gases in the Earth's atmosphere
+    over time, determine the percentage of carbon dioxide at $300$ million years ago
+    and at $100$ million years ago. Calculate the difference in the percentage of
+    carbon dioxide between these two times.
+  variables: []
+solution:
+  final_answer: 12.0
+  marks_available: 3
+  steps:
+  - step_number: 1
+    text: Read the percentage of carbon dioxide at $300$ million years ago from the
+      graph.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 15.0
+    tolerance: 0.5
+  - step_number: 2
+    text: Read the percentage of carbon dioxide at $100$ million years ago from the
+      graph.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 3.0
+    tolerance: 0.5
+  - step_number: 3
+    text: 'Calculate the difference between the two values: $15.0\% - 3.0\% = 12.0\%.$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 12.0
+    tolerance: 0.5
+media:
+  diagram_url: I/G15.png
+  video_explainer_url: null
+tags:
+- Atmosphere
+- Graph Skills
+- GCSE Chemistry
+- GCSE Physics
