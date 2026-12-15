@@ -27,7 +27,7 @@ solution:
     milestone_value: 45.6
     tolerance: 0.1
 media:
-  diagram_url: I/PCC4.png
+  diagram_url: null
   video_explainer_url: null
 tags:
 - Chemistry
