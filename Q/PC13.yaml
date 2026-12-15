@@ -1,0 +1,35 @@
+id: PC13
+metadata:
+  topic: Percentage Yield
+  marks: 2
+  difficulty_level: 1.5
+question:
+  text: Calculate the percentage yield of ammonia if $15.0\text{ g}$ of ammonia is
+    actually produced in a reaction where the maximum theoretical mass is $20.0\text{
+    g}$.
+  variables: []
+solution:
+  final_answer: 75.0
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Substitute the actual yield and theoretical yield into the percentage yield
+      formula: $\frac{\text{Actual yield}}{\text{Theoretical yield}} \times 100$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.75
+    tolerance: 0.01
+  - step_number: 2
+    text: Calculate the final percentage yield to obtain $75.0\%$.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 75.0
+    tolerance: 0.1
+media:
+  diagram_url: I/PC13.png
+  video_explainer_url: null
+tags:
+- chemistry
+- percentage yield
+- calculations
+- GCSE
