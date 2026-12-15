@@ -1,0 +1,37 @@
+id: PC20
+metadata:
+  topic: Biology
+  marks: 2
+  difficulty_level: 0.5
+question:
+  text: A scientist counts a total of $342$ bacterial colonies on an agar plate. Out
+    of these, $45$ colonies show resistance to an antibiotic. Calculate the percentage
+    of bacterial colonies that are resistant to the antibiotic. Give your answer to
+    two decimal places.
+  variables: []
+solution:
+  final_answer: 13.16
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Divide the number of resistant colonies by the total number of colonies:
+      $\frac{45}{342}$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.131578
+    tolerance: 0.001
+  - step_number: 2
+    text: 'Multiply by $100$ to find the percentage and round to two decimal places:
+      $13.16\%$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 13.16
+    tolerance: 0.05
+media:
+  diagram_url: I/PC20.png
+  video_explainer_url: null
+tags:
+- GCSE
+- Biology
+- Percentage
+- Calculation
