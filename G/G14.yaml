@@ -1,0 +1,54 @@
+type: line
+title: Carbon Dioxide in the Atmosphere over Time
+xlabel: Time before present (billions of years)
+ylabel: Percentage of carbon dioxide (%)
+axes:
+  xmin: 0.0
+  xmax: 4.0
+  xtick_distance: 1.0
+  ymin: 0.0
+  ymax: 100.0
+  ytick_distance: 20.0
+  x_major_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: solid
+  y_major_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: solid
+  x_minor_grid:
+    present: true
+    color: '#e5e5e5'
+    opacity: 0.3
+    style: dashed
+    divisions: 5
+  y_minor_grid:
+    present: true
+    color: '#e5e5e5'
+    opacity: 0.3
+    style: dashed
+    divisions: 4
+data: null
+datasets:
+- name: CO2 levels
+  label: Carbon Dioxide
+  type: line
+  color: '#1f77b4'
+  point_size: 4
+  coordinates:
+  - x: 4.0
+    y: 80.0
+  - x: 3.5
+    y: 15.0
+  - x: 3.0
+    y: 10.0
+  - x: 2.0
+    y: 2.0
+  - x: 1.0
+    y: 0.04
+  - x: 0.0
+    y: 0.04
+  points: null
