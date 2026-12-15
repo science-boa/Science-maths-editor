@@ -27,8 +27,8 @@ solution:
     milestone_value: 30.0
     tolerance: 0.1
 media:
-  diagram_url: null
-  video_explainer_url: null
+  diagram_url: none
+  video_explainer_url: none
 tags:
 - GCSE Physics
 - Percentage Change
