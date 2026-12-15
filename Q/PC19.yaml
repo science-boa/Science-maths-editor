@@ -1,0 +1,37 @@
+id: PC19
+metadata:
+  topic: Biology
+  marks: 2
+  difficulty_level: 0.5
+question:
+  text: A scientist counts a total of $342$ bacterial cells in a culture, of which
+    $57$ cells are observed to be undergoing cell division. Calculate the percentage
+    of bacterial cells undergoing cell division.
+  variables:
+  - total_cells
+  - dividing_cells
+solution:
+  final_answer: 16.67
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Divide the number of dividing cells by the total number of cells: $\frac{57}{342}$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.16666
+    tolerance: 0.001
+  - step_number: 2
+    text: 'Multiply by $100$ to find the percentage and round to an appropriate number
+      of decimal places: $16.67\%$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 16.67
+    tolerance: 0.05
+media:
+  diagram_url: I/PC19.png
+  video_explainer_url: null
+tags:
+- GCSE
+- Biology
+- Percentage Calculation
+- Cell Division
