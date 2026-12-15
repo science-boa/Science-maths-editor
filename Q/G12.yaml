@@ -1,0 +1,28 @@
+id: G12
+metadata:
+  topic: Rate of Reaction
+  marks: 1
+  difficulty_level: 1.0
+question:
+  text: The line graph shows the volume of gas produced over time during the reaction
+    of calcium carbonate with hydrochloric acid. Use the graph to determine the volume
+    of gas produced at $t = 30\text{ s}$.
+  variables: []
+solution:
+  final_answer: 45.0
+  marks_available: 1
+  steps:
+  - step_number: 1
+    text: Locate $30\text{ s}$ on the x-axis, follow the line up to the curve, and
+      read the corresponding value on the y-axis.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 45.0
+    tolerance: 2.0
+media:
+  diagram_url: I/G12.png
+  video_explainer_url: null
+tags:
+- GCSE Chemistry
+- Rate of Reaction
+- Graph Interpretation
