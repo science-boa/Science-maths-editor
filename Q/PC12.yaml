@@ -1,0 +1,37 @@
+id: PC12
+metadata:
+  topic: Ecology
+  marks: 2
+  difficulty_level: 0.4
+question:
+  text: A student investigated the distribution of daisy plants in a field. Out of
+    $50$ sampled quadrats, daisy plants were found in $35$ of them. Calculate the
+    percentage of quadrats that contained daisy plants.
+  variables:
+  - total_quadrats
+  - quadrats_with_daisies
+solution:
+  final_answer: 70.0
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Divide the number of quadrats containing daisies by the total number of
+      quadrats: $\frac{35}{50}$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.7
+    tolerance: 0.0
+  - step_number: 2
+    text: 'Multiply by $100$ to find the percentage: $0.7 \times 100 = 70\%$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 70.0
+    tolerance: 0.0
+media:
+  diagram_url: I/PC12.png
+  video_explainer_url: null
+tags:
+- Ecology
+- Sampling
+- Percentage Calculation
+- GCSE Biology
