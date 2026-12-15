@@ -1,0 +1,38 @@
+id: PC17
+metadata:
+  topic: Energy Efficiency
+  marks: 2
+  difficulty_level: 0.5
+question:
+  text: A heating element transfers $345\text{ J}$ of useful thermal energy to the
+    surroundings when supplied with $420\text{ J}$ of electrical energy. Calculate
+    the percentage efficiency of the heating element.
+  variables:
+  - useful_energy
+  - total_energy
+solution:
+  final_answer: 82.14
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Substitute the correct values into the efficiency equation: $\text{Efficiency}
+      = \frac{\text{Useful output energy}}{\text{Total input energy}} \times 100$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 345.0
+    tolerance: 0.0
+  - step_number: 2
+    text: Calculate the final percentage efficiency to an appropriate number of significant
+      figures.
+    marks_assigned: 1
+    check_type: range
+    milestone_value: 82.14
+    tolerance: 0.5
+media:
+  diagram_url: I/PC17.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Energy
+- Efficiency
+- Calculations
