@@ -1,0 +1,30 @@
+id: G14
+metadata:
+  topic: History of the Atmosphere
+  marks: 1
+  difficulty_level: 0.5
+question:
+  text: The line graph shows the percentage of carbon dioxide in the Earth's atmosphere
+    over the last $4$ billion years. Use the graph to determine the percentage of
+    carbon dioxide at $3.5$ billion years ago.
+  variables: []
+solution:
+  final_answer: 15.0
+  marks_available: 1
+  steps:
+  - step_number: 1
+    text: Locate $3.5$ billion years ago on the x-axis, follow the gridline up to
+      the curve, and read the corresponding value on the y-axis between the minor
+      gridlines.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 15.0
+    tolerance: 1.0
+media:
+  diagram_url: I/G14.png
+  video_explainer_url: null
+tags:
+- Atmosphere
+- Graph Reading
+- GCSE Chemistry
+- Earth Science
