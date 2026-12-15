@@ -1,0 +1,60 @@
+type: line
+title: Volume of Gas Produced Over Time
+xlabel: Time ($t$) / s
+ylabel: Volume of gas / $\text{cm}^3$
+axes:
+  xmin: 0.0
+  xmax: 100.0
+  xtick_distance: 10.0
+  ymin: 0.0
+  ymax: 60.0
+  ytick_distance: 10.0
+  x_major_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: solid
+  y_major_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: solid
+  x_minor_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: dotted
+    divisions: 5
+  y_minor_grid:
+    present: true
+    color: '#000000'
+    opacity: 1.0
+    style: dashed
+    divisions: 5
+data: null
+datasets:
+- name: Reaction Curve
+  label: Volume vs Time
+  type: line
+  color: '#1f77b4'
+  point_size: 4
+  coordinates:
+  - x: 0.0
+    y: 0.0
+  - x: 10.0
+    y: 20.0
+  - x: 20.0
+    y: 35.0
+  - x: 30.0
+    y: 45.0
+  - x: 40.0
+    y: 48.0
+  - x: 50.0
+    y: 50.0
+  - x: 60.0
+    y: 50.0
+  - x: 80.0
+    y: 50.0
+  - x: 100.0
+    y: 50.0
+  points: null
