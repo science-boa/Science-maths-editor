@@ -1,0 +1,28 @@
+id: G13
+metadata:
+  topic: Motion Graphs
+  marks: 1
+  difficulty_level: 1.0
+question:
+  text: Using the velocity-time graph, determine the velocity of the object at a time
+    of $t = 3\text{ s}$.
+  variables: []
+solution:
+  final_answer: 6.0
+  marks_available: 1
+  steps:
+  - step_number: 1
+    text: Locate $3\text{ s}$ on the x-axis, move vertically to the line, and read
+      the corresponding value on the y-axis, which is $6\text{ m/s}$.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 6.0
+    tolerance: 0.2
+media:
+  diagram_url: I/G13.png
+  video_explainer_url: null
+tags:
+- GCSE
+- Physics
+- Motion
+- Graphs
