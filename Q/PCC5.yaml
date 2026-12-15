@@ -1,0 +1,49 @@
+id: PCC5
+metadata:
+  topic: Quantitative Chemistry
+  marks: 4
+  difficulty_level: 2.5
+question:
+  text: 'The graph shows the volume of gas produced over time during a decomposition
+    reaction. Using the graph, find the volume of gas produced at $t = 20\text{ s}$
+    and at $t = 80\text{ s}$. Calculate the percentage change in the volume of gas
+    produced between $t = 20\text{ s}$ and $t = 80\text{ s}$. You must use the equation:
+    $\text{Percentage Change} = \frac{\text{Final Value} - \text{Initial Value}}{\text{Initial
+    Value}} \times 100$'
+  variables: []
+solution:
+  final_answer: 150.0
+  marks_available: 4
+  steps:
+  - step_number: 1
+    text: Determine the volume at $t = 20\text{ s}$ from the graph.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 20.0
+    tolerance: 1.0
+  - step_number: 2
+    text: Determine the volume at $t = 80\text{ s}$ from the graph.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 50.0
+    tolerance: 1.0
+  - step_number: 3
+    text: Substitute the values into the percentage change equation.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 150.0
+    tolerance: 5.0
+  - step_number: 4
+    text: Calculate the correct final percentage change.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 150.0
+    tolerance: 5.0
+media:
+  diagram_url: I/PCC5.png
+  video_explainer_url: null
+tags:
+- quantitative chemistry
+- graphs
+- percentage change
+- GCSE Chemistry
