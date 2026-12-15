@@ -1,0 +1,29 @@
+id: G11
+metadata:
+  topic: Biology
+  marks: 1
+  difficulty_level: 0.2
+question:
+  text: The bar chart below shows the number of individuals with different blood groups
+    in a small sample. Use the graph to determine the number of individuals with blood
+    group $B$.
+  variables: []
+solution:
+  final_answer: 12.0
+  marks_available: 1
+  steps:
+  - step_number: 1
+    text: Locate blood group $B$ on the $x$-axis and read the corresponding value
+      on the $y$-axis.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 12.0
+    tolerance: 0.0
+media:
+  diagram_url: I/G11.png
+  video_explainer_url: null
+tags:
+- GCSE
+- Biology
+- Data Analysis
+- Bar Chart
