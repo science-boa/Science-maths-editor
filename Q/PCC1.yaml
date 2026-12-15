@@ -1,0 +1,35 @@
+id: PCC1
+metadata:
+  topic: Percentage Change
+  marks: 2
+  difficulty_level: 2.0
+question:
+  text: 'Calculate the percentage change in the power output of a solar panel if its
+    initial power output was $50\text{ W}$ and its final power output is $65\text{
+    W}$. Use the equation: $\text{Percentage Change} = \frac{\text{Change in Value}}{\text{Initial
+    Value}} \times 100$'
+  variables: []
+solution:
+  final_answer: 30.0
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Calculate the change in value: $65\text{ W} - 50\text{ W} = 15\text{ W}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 15.0
+    tolerance: 0.01
+  - step_number: 2
+    text: 'Divide the change by the initial value and multiply by $100$: $\frac{15}{50}
+      \times 100 = 30\%$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 30.0
+    tolerance: 0.1
+media:
+  diagram_url: I/PCC1.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Percentage Change
+- Calculations
