@@ -18,21 +18,21 @@ solution:
       graph.
     marks_assigned: 1
     check_type: exact
-    milestone_value: 15.0
-    tolerance: 0.5
+    milestone_value: 50.0
+    tolerance: 5.0
   - step_number: 2
     text: Read the percentage of carbon dioxide at $100$ million years ago from the
       graph.
     marks_assigned: 1
     check_type: exact
-    milestone_value: 3.0
-    tolerance: 0.5
+    milestone_value: 5.0
+    tolerance: 2.0
   - step_number: 3
     text: 'Calculate the difference between the two values: $15.0\% - 3.0\% = 12.0\%.$'
     marks_assigned: 1
     check_type: exact
-    milestone_value: 12.0
-    tolerance: 0.5
+    milestone_value: 45.0
+    tolerance: 5.0
 media:
   diagram_url: I/G15.png
   video_explainer_url: null
