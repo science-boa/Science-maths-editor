@@ -1,0 +1,35 @@
+id: PC18
+metadata:
+  topic: Energy Efficiency
+  marks: 2
+  difficulty_level: 0.5
+question:
+  text: A hydraulic press receives a total input energy of $480\text{ J}$ and transfers
+    $312\text{ J}$ of useful output energy. Calculate the percentage efficiency of
+    the hydraulic press.
+  variables: []
+solution:
+  final_answer: 65.0
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Substitute the values into the efficiency equation: $\text{Efficiency}
+      = \frac{\text{Useful output energy}}{\text{Total input energy}} \times 100$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 312.0
+    tolerance: 0.0
+  - step_number: 2
+    text: Calculate the final percentage efficiency.
+    marks_assigned: 1
+    check_type: range
+    milestone_value: 65.0
+    tolerance: 0.5
+media:
+  diagram_url: I/PC18.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Energy
+- Efficiency
+- Calculation
