@@ -1,0 +1,36 @@
+id: PCC4
+metadata:
+  topic: Quantitative Chemistry
+  marks: 2
+  difficulty_level: 2.0
+question:
+  text: 'In an experiment, the mass of a reactant increased from $12.5\text{ g}$ to
+    $18.2\text{ g}$. Calculate the percentage increase in mass. Use the equation:
+    $\text{Percentage change} = \frac{\text{final value} - \text{initial value}}{\text{initial
+    value}} \times 100$'
+  variables: []
+solution:
+  final_answer: 45.6
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Calculate the change in mass: $18.2 - 12.5 = 5.7\text{ g}$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 5.7
+    tolerance: 0.01
+  - step_number: 2
+    text: 'Divide by the initial mass and multiply by 100: $\frac{5.7}{12.5} \times
+      100 = 45.6\%$'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 45.6
+    tolerance: 0.1
+media:
+  diagram_url: I/PCC4.png
+  video_explainer_url: null
+tags:
+- Chemistry
+- GCSE
+- Percentage Change
+- Quantitative
