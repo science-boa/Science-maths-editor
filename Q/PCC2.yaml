@@ -26,7 +26,7 @@ solution:
     milestone_value: 30.0
     tolerance: 0.1
 media:
-  diagram_url: I/PCC2.png
+  diagram_url: null
   video_explainer_url: null
 tags:
 - GCSE Physics
