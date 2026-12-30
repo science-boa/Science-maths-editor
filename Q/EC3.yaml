@@ -1,0 +1,44 @@
+id: EC3
+metadata:
+  topic: Electricity
+  marks: 2
+  difficulty_level: 1.5
+question:
+  text: A student sets up a simple circuit containing a lamp. A current of $2.5\text{
+    A}$ flows through the lamp for $4\text{ minutes}$. Use the equation $Q = I \times
+    t$ to calculate the total charge, $Q$, that passes through the lamp.
+  variables:
+  - I
+  - t
+  - Q
+solution:
+  final_answer: 600.0
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Convert the time from minutes to seconds: $4 \times 60 = 240\text{ s}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 240.0
+    tolerance: 0.0
+  - step_number: 2
+    text: 'Substitute the values into the equation $Q = I \times t$: $2.5 \times 240
+      = 600\text{ C}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 600.0
+    tolerance: 0.0
+  - step_number: 3
+    text: If you answered 10 then you forgot to convert from minutes to seconds
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 10.0
+    tolerance: 0.0
+media:
+  diagram_url: I/EC3.png
+  video_explainer_url: null
+tags:
+- Electricity
+- Charge
+- GCSE Physics
+- Calculations
