@@ -1,0 +1,42 @@
+id: EC7
+metadata:
+  topic: Electricity
+  marks: 3
+  difficulty_level: 2.0
+question:
+  text: A resistor has a current of $I = 3.5\text{ A}$ flowing through it. The resistance
+    of the resistor is $R = 12\text{ }\Omega$. Use the equation $V = I \times R$ to
+    calculate the potential difference $V$ across the resistor.
+  variables:
+  - I
+  - R
+solution:
+  final_answer: 42.0
+  marks_available: 3
+  steps:
+  - step_number: 1
+    text: 'State the formula to be used: $V = I \times R$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.0
+    tolerance: 0.0
+  - step_number: 2
+    text: 'Substitute the given values into the equation: $V = 3.5 \times 12$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.0
+    tolerance: 0.0
+  - step_number: 3
+    text: 'Calculate the final answer: $V = 42\text{ V}$.'
+    marks_assigned: 1
+    check_type: range
+    milestone_value: 42.0
+    tolerance: 0.1
+media:
+  diagram_url: I/EC7.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Electricity
+- Ohm's Law
+- Potential Difference
