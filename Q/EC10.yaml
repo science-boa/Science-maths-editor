@@ -1,0 +1,43 @@
+id: EC10
+metadata:
+  topic: Electricity
+  marks: 3
+  difficulty_level: 2.0
+question:
+  text: A device transfers $1200\text{ J}$ of energy when connected to a potential
+    difference of $240\text{ V}$. Calculate the charge $Q$ flowing through the device.
+    Use the equation $E = Q \times V$.
+  variables:
+  - E
+  - V
+  - Q
+solution:
+  final_answer: 5.0
+  marks_available: 3
+  steps:
+  - step_number: 1
+    text: 'Identify the relevant equation and rearrange for charge: $Q = \frac{E}{V}$'
+    marks_assigned: 1
+    check_type: equation_rearrangement
+    milestone_value: 0.0
+    tolerance: 0.0
+  - step_number: 2
+    text: 'Substitute the values into the equation: $Q = \frac{1200}{240}$'
+    marks_assigned: 1
+    check_type: substitution
+    milestone_value: 0.0
+    tolerance: 0.0
+  - step_number: 3
+    text: 'Calculate the final answer with units: $5\text{ C}$'
+    marks_assigned: 1
+    check_type: final_answer
+    milestone_value: 5.0
+    tolerance: 0.01
+media:
+  diagram_url: I/EC10.png
+  video_explainer_url: null
+tags:
+- Electricity
+- Energy
+- Charge
+- GCSE Physics
