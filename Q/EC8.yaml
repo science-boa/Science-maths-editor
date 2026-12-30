@@ -1,0 +1,44 @@
+id: EC8
+metadata:
+  topic: Electricity
+  marks: 3
+  difficulty_level: 2.0
+question:
+  text: 'A resistor in a circuit has a current of $250\text{ mA}$ flowing through
+    it. The resistance of the component is $48\;\Omega$. Calculate the potential difference
+    across the resistor. Use the equation: $V = I \times R$.'
+  variables:
+  - I
+  - R
+  - V
+solution:
+  final_answer: 12.0
+  marks_available: 3
+  steps:
+  - step_number: 1
+    text: 'Convert the current from milliamperes to amperes: $I = 250\text{ mA} =
+      0.25\text{ A}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.25
+    tolerance: 0.01
+  - step_number: 2
+    text: 'Substitute the values into the equation: $V = 0.25 \times 48$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 12.0
+    tolerance: 0.1
+  - step_number: 3
+    text: 'Calculate the final potential difference: $V = 12\text{ V}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 12.0
+    tolerance: 0.1
+media:
+  diagram_url: I/EC8.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Electricity
+- Ohm's Law
+- Calculations
