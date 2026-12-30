@@ -1,0 +1,44 @@
+id: EC6
+metadata:
+  topic: Electricity
+  marks: 3
+  difficulty_level: 2.0
+question:
+  text: A hair dryer has a current of $5.0\ \text{A}$ flowing through it. If a total
+    charge of $150\ \text{C}$ passes through the hair dryer, calculate the time in
+    seconds it takes for this charge to flow. Use the equation $Q = I \times t$.
+  variables:
+  - Q
+  - I
+  - t
+solution:
+  final_answer: 30.0
+  marks_available: 3
+  steps:
+  - step_number: 1
+    text: 'Identify the given values: $Q = 150\ \text{C}$ and $I = 5.0\ \text{A}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 150.0
+    tolerance: 0.0
+  - step_number: 2
+    text: 'Rearrange the equation $Q = I \times t$ to solve for time: $t = \frac{Q}{I}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 5.0
+    tolerance: 0.0
+  - step_number: 3
+    text: 'Substitute the values into the equation: $t = \frac{150}{5.0} = 30\ \text{s}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 30.0
+    tolerance: 0.1
+media:
+  diagram_url: I/EC6.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Electricity
+- Charge
+- Current
+- Time
