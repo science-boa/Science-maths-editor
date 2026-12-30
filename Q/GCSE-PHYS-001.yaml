@@ -1,0 +1,38 @@
+id: GCSE-PHYS-001
+metadata:
+  topic: Electricity
+  marks: 2
+  difficulty_level: 0.5
+question:
+  text: 'A heater is connected to a power supply. A current of $2.5\text{ A}$ flows
+    through the heater for $3\text{ minutes}$. Calculate the total charge, $Q$, that
+    passes through the heater. Use the equation: $Q = I \times t$.'
+  variables:
+  - I
+  - t
+  - Q
+solution:
+  final_answer: 450.0
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: 'Convert time from minutes to seconds: $3 \times 60 = 180\text{ s}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 180.0
+    tolerance: 0.0
+  - step_number: 2
+    text: 'Substitute values into the equation $Q = I \times t$: $2.5 \times 180 =
+      450\text{ C}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 450.0
+    tolerance: 0.0
+media:
+  diagram_url: I/GCSE-PHYS-001.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Electricity
+- Charge
+- Calculations
