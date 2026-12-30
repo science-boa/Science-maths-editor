@@ -1,0 +1,38 @@
+id: EC2
+metadata:
+  topic: Electricity
+  marks: 2
+  difficulty_level: 1.5
+question:
+  text: 'A student connects a resistor to a power supply. A current of $2.5\text{
+    A}$ flows through the circuit for a time of $60\text{ s}$. Calculate the charge,
+    $Q$, that flows through the resistor. Use the equation: $Q = I \times t$'
+  variables:
+  - I
+  - t
+solution:
+  final_answer: 150.0
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: Substitute the correct values into the equation $Q = I \times t$, giving
+      $2.5 \times 60$.
+    marks_assigned: 1
+    check_type: substitution
+    milestone_value: 1.0
+    tolerance: 0.0
+  - step_number: 2
+    text: Calculate the final answer and include the correct unit of coulombs (\text{C}),
+      giving $150\text{ C}$.
+    marks_assigned: 1
+    check_type: final_answer
+    milestone_value: 150.0
+    tolerance: 0.1
+media:
+  diagram_url: I/EC2.png
+  video_explainer_url: null
+tags:
+- electricity
+- charge
+- GCSE
+- physics
