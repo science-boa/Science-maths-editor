@@ -1,0 +1,45 @@
+id: EC5
+metadata:
+  topic: Electricity
+  marks: 3
+  difficulty_level: 2.0
+question:
+  text: A student builds a simple circuit. A total charge $Q = 45\text{ C}$ flows
+    through a resistor in a time $t = 15\text{ s}$. Use the equation $Q = I \times
+    t$ to calculate the electric current $I$ in the resistor.
+  variables:
+  - Q
+  - t
+  - I
+solution:
+  final_answer: 3.0
+  marks_available: 3
+  steps:
+  - step_number: 1
+    text: Recall or state the equation $Q = I \times t$ and rearrange for $I$, so
+      $I = \frac{Q}{t}$.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 1.0
+    tolerance: 0.0
+  - step_number: 2
+    text: 'Substitute the given values into the rearranged equation: $I = \frac{45}{15}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 3.0
+    tolerance: 0.0
+  - step_number: 3
+    text: 'Calculate the final answer with correct unit: $3.0\text{ A}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 3.0
+    tolerance: 0.01
+media:
+  diagram_url: I/EC5.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Electricity
+- Current
+- Charge
+- Equation
