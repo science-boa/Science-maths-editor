@@ -1,0 +1,45 @@
+id: EC9
+metadata:
+  topic: Electricity
+  marks: 3
+  difficulty_level: 2.0
+question:
+  text: A student connects a resistor to a power supply. The potential difference
+    $V$ across the resistor is $12.0\text{ V}$ and the current $I$ flowing through
+    it is $0.5\text{ A}$. Use the equation $V = I \times R$ to calculate the resistance
+    $R$ of the resistor.
+  variables:
+  - V
+  - I
+  - R
+solution:
+  final_answer: 24.0
+  marks_available: 3
+  steps:
+  - step_number: 1
+    text: 'Rearrange the equation $V = I \times R$ to make $R$ the subject: $R = \frac{V}{I}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.0
+    tolerance: 0.0
+  - step_number: 2
+    text: 'Substitute the values into the rearranged equation: $R = \frac{12.0}{0.5}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.0
+    tolerance: 0.0
+  - step_number: 3
+    text: 'Calculate the final answer for resistance: $R = 24.0\text{ }\Omega$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 24.0
+    tolerance: 0.1
+media:
+  diagram_url: I/EC9.png
+  video_explainer_url: null
+tags:
+- Electricity
+- Potential Difference
+- Current
+- Resistance
+- Ohm's Law
