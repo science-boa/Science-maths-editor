@@ -1,0 +1,60 @@
+id: EC11
+metadata:
+  topic: Electricity
+  marks: 5
+  difficulty_level: 0.6
+question:
+  text: A student sets up a simple circuit to power a small motor. A current of $I
+    = 2.5\ \text{A}$ flows through the motor for a time of $t = 60\ \text{s}$. The
+    potential difference across the motor is $V = 12\ \text{V}$. Calculate the total
+    energy transferred, $E$. Use the equations $Q = I \times t$ and $E = Q \times
+    V$.
+  variables:
+  - I
+  - t
+  - V
+  - E
+solution:
+  final_answer: 1800.0
+  marks_available: 5
+  steps:
+  - step_number: 1
+    text: 'State the formula for charge: $Q = I \times t$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.0
+    tolerance: 0.0
+  - step_number: 2
+    text: 'Substitute the values of current and time into the charge equation: $Q
+      = 2.5 \times 60$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.0
+    tolerance: 0.0
+  - step_number: 3
+    text: Calculate the charge $Q = 150\ \text{C}$.
+    marks_assigned: 1
+    check_type: range
+    milestone_value: 150.0
+    tolerance: 0.1
+  - step_number: 4
+    text: Substitute the charge and potential difference into the energy equation
+      $E = Q \times V$, giving $E = 150 \times 12$.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 0.0
+    tolerance: 0.0
+  - step_number: 5
+    text: Calculate the final energy transferred $E = 1800\ \text{J}$.
+    marks_assigned: 1
+    check_type: range
+    milestone_value: 1800.0
+    tolerance: 1.0
+media:
+  diagram_url: I/EC11.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Electricity
+- Energy Transfer
+- Charge
