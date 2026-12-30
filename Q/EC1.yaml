@@ -1,0 +1,36 @@
+id: EC1
+metadata:
+  topic: Electricity
+  marks: 2
+  difficulty_level: 1.0
+question:
+  text: A circuit is connected with a current of $I = 3.0\text{ A}$ flowing through
+    a resistor for a time of $t = 120\text{ s}$. Calculate the total charge $Q$ that
+    passes through the resistor. Use the equation $Q = I \times t$.
+  variables:
+  - I
+  - t
+solution:
+  final_answer: 360.0
+  marks_available: 2
+  steps:
+  - step_number: 1
+    text: Substitute the values of current and time into the equation $Q = I \times
+      t$.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 3.0
+    tolerance: 0.0
+  - step_number: 2
+    text: Calculate the final value for charge $Q = 3.0 \times 120 = 360\text{ C}$.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 360.0
+    tolerance: 0.0
+media:
+  diagram_url: I/EC1.png
+  video_explainer_url: null
+tags:
+- Electricity
+- Charge
+- GCSE Physics
