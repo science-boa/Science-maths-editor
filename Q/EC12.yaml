@@ -1,0 +1,55 @@
+id: EC12
+metadata:
+  topic: Electricity
+  marks: 5
+  difficulty_level: 0.6
+question:
+  text: A student sets up a simple circuit. A current ($I$) of $2.5\text{ A}$ flows
+    through a component for a time ($t$) of $60\text{ s}$. The energy ($E$) transferred
+    to the component is $900\text{ J}$. Calculate the potential difference ($V$) across
+    the component. Use the equations $Q = I \times t$ and $E = Q \times V$.
+  variables:
+  - I
+  - t
+  - E
+solution:
+  final_answer: 6.0
+  marks_available: 5
+  steps:
+  - step_number: 1
+    text: Calculate the total charge ($Q$) passed using the equation $Q = I \times
+      t$.
+    marks_assigned: 2
+    check_type: exact
+    milestone_value: 150.0
+    tolerance: 0.1
+  - step_number: 2
+    text: 'Rearrange the energy equation $E = Q \times V$ to solve for potential difference:
+      $V = \frac{E}{Q}$.'
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 150.0
+    tolerance: 0.1
+  - step_number: 3
+    text: Substitute the values of $E$ ($900\text{ J}$) and $Q$ ($150\text{ C}$) into
+      the rearranged equation.
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 6.0
+    tolerance: 0.01
+  - step_number: 4
+    text: State the final calculated potential difference with correct units ($6.0\text{
+      V}$).
+    marks_assigned: 1
+    check_type: exact
+    milestone_value: 6.0
+    tolerance: 0.01
+media:
+  diagram_url: I/EC12.png
+  video_explainer_url: null
+tags:
+- GCSE Physics
+- Electricity
+- Charge
+- Energy
+- Potential Difference
